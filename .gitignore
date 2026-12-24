@@ -1,0 +1,16 @@
+native/build/
+build/
+# 历史遗留：早期每个游戏带一份 Arduboy2 库副本的旧目录，已合并进 native/lib，不入库
+native/src/
+*.uf2
+*.elf
+*.bin
+*.map
+*.log
+*.o
+*.d
+CMakeCache.txt
+CMakeFiles/
+.vscode/
+.DS_Store
+Thumbs.db

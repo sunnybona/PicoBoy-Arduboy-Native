@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+build*/
+build_standalone/
+*.o
+*.a
+*.elf
+*.uf2
+*.bin
+*.hex
+*.dis
+*.map
+*.d
